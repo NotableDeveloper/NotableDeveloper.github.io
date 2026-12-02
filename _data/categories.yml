@@ -22,3 +22,8 @@
           url: /categories/network/theory/
         - title: Practice
           url: /categories/network/practice/
+- title: NetworkSecurity
+  url: /categories/network-security/
+  children:
+    - title: Theory
+      url: /categories/network-security/theory/
